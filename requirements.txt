@@ -3,4 +3,4 @@ python-libsbml>=5.21.0
 sbmlutils>=0.9.6
 tellurium>=2.2.11.2
 numpy>=2.4.1
-sbmlpbkutils @ git+https://github.com/jwkruisselbrink/sbml-pbk-utils.git@v0.39.0
+sbmlpbkutils @ git+https://github.com/jwkruisselbrink/sbml-pbk-utils.git@v0.41.0
